@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowDown, Sparkles } from 'lucide-react';
+import { ArrowDown } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
 interface HeroProps {
@@ -67,7 +67,7 @@ export const Hero: React.FC<HeroProps> = ({ onLearnMoreClick, onHireClick }) => 
 
             {/* Headline with Playfair Display / Editorial Serif font */}
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] font-bold text-[#0F1D38] dark:text-white font-editorial leading-[1.12] tracking-tight mb-5 sm:mb-6 text-balance">
-              I’m Designer
+              I’m Student
               <br />
               <span className="text-[#0B192C] dark:text-slate-100">{PERSONAL_INFO.name}</span>
             </h1>
@@ -121,17 +121,6 @@ export const Hero: React.FC<HeroProps> = ({ onLearnMoreClick, onHireClick }) => 
 
                 {/* Ambient vignette gradient */}
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/30 via-transparent to-transparent opacity-60 pointer-events-none" />
-              </div>
-
-              {/* Minimal floating experience card */}
-              <div className="absolute -bottom-4 -left-4 sm:left-4 bg-white/95 dark:bg-[#0B192C]/95 backdrop-blur-md border border-slate-200 dark:border-slate-800 rounded-xl p-3.5 shadow-md flex items-center gap-3">
-                <div className="w-10 h-10 rounded-lg bg-[#FF4B3E]/10 flex items-center justify-center text-[#FF4B3E]">
-                  <Sparkles size={20} />
-                </div>
-                <div>
-                  <p className="text-xs font-bold text-slate-900 dark:text-white">UI/UX & Engineering</p>
-                  <p className="text-[11px] text-slate-500 dark:text-slate-400">8+ Tahun Pengalaman Industri</p>
-                </div>
               </div>
 
             </div>

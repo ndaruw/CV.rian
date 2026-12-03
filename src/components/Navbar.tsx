@@ -27,9 +27,6 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   const navLinks = [
     { label: 'Tentang', href: '#tentang' },
-    { label: 'Layanan', href: '#layanan' },
-    { label: 'Portofolio', href: '#portofolio' },
-    { label: 'Pengalaman', href: '#pengalaman' },
     { label: 'Kontak', href: '#kontak' }
   ];
 

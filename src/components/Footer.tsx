@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Github, Linkedin, Twitter, Heart } from 'lucide-react';
+import { ArrowUp } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
 interface FooterProps {
@@ -49,12 +49,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenDeployGuide }) => {
             </a>
             <span>·</span>
             <a
-              href={PERSONAL_INFO.linkedin}
+              href={PERSONAL_INFO.instagram}
               target="_blank"
               rel="noreferrer"
               className="hover:text-slate-900 dark:hover:text-white transition-colors"
             >
-              LinkedIn
+              Instagram
             </a>
           </div>
 

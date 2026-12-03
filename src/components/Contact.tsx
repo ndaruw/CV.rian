@@ -2,17 +2,12 @@ import React, { useState } from 'react';
 import { Mail, Copy, Check, Send, MapPin, MessageSquare, ArrowUpRight } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
-interface ContactProps {
-  initialService?: string;
-}
-
-export const Contact: React.FC<ContactProps> = ({ initialService }) => {
+export const Contact: React.FC = () => {
   const [copied, setCopied] = useState(false);
   const [formState, setFormState] = useState({
     name: '',
     email: '',
-    service: initialService || 'UI/UX Design & Prototyping',
-    budget: '< $1,000 USD',
+    subject: '',
     message: ''
   });
   const [submitted, setSubmitted] = useState(false);
@@ -100,7 +95,7 @@ export const Contact: React.FC<ContactProps> = ({ initialService }) => {
                 <div>
                   <p className="text-xs text-slate-500 dark:text-slate-400">Lokasi & Zona Waktu</p>
                   <p className="text-sm font-semibold text-slate-900 dark:text-white">
-                    {PERSONAL_INFO.location} (WIB / UTC+7)
+                    {PERSONAL_INFO.location} (WIB)
                   </p>
                 </div>
               </div>
@@ -123,22 +118,12 @@ export const Contact: React.FC<ContactProps> = ({ initialService }) => {
                 </a>
                 <span className="text-slate-300 dark:text-slate-700">·</span>
                 <a
-                  href={PERSONAL_INFO.linkedin}
+                  href={PERSONAL_INFO.instagram}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-[#FF4B3E] dark:hover:text-[#FF4B3E] transition-colors"
                 >
-                  <span>LinkedIn</span>
-                  <ArrowUpRight size={13} />
-                </a>
-                <span className="text-slate-300 dark:text-slate-700">·</span>
-                <a
-                  href={PERSONAL_INFO.twitter}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-[#FF4B3E] dark:hover:text-[#FF4B3E] transition-colors"
-                >
-                  <span>X (Twitter)</span>
+                  <span>Instagram</span>
                   <ArrowUpRight size={13} />
                 </a>
               </div>
@@ -167,8 +152,7 @@ export const Contact: React.FC<ContactProps> = ({ initialService }) => {
                       setFormState({
                         name: '',
                         email: '',
-                        service: 'UI/UX Design & Prototyping',
-                        budget: '< $1,000 USD',
+                        subject: '',
                         message: ''
                       });
                     }}
@@ -210,38 +194,17 @@ export const Contact: React.FC<ContactProps> = ({ initialService }) => {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                  <div>
-                    <label className="text-xs font-bold text-slate-700 dark:text-slate-300 block mb-1.5">
-                      Kebutuhan Layanan
-                    </label>
-                    <select
-                      value={formState.service}
-                      onChange={(e) => setFormState({ ...formState, service: e.target.value })}
-                      className="w-full text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-3.5 py-2.5 text-slate-900 dark:text-white focus:outline-hidden focus:border-[#FF4B3E] transition-colors"
-                    >
-                      <option value="UI/UX Design & Prototyping">UI/UX Design & Prototyping</option>
-                      <option value="Frontend Web Engineering">Frontend Web Engineering</option>
-                      <option value="Brand Identity & Visual System">Brand Identity & Visual System</option>
-                      <option value="Full Project (Design + Code)">Full Project (Design + Code)</option>
-                    </select>
-                  </div>
-
-                  <div>
-                    <label className="text-xs font-bold text-slate-700 dark:text-slate-300 block mb-1.5">
-                      Estimasi Budget
-                    </label>
-                    <select
-                      value={formState.budget}
-                      onChange={(e) => setFormState({ ...formState, budget: e.target.value })}
-                      className="w-full text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-3.5 py-2.5 text-slate-900 dark:text-white focus:outline-hidden focus:border-[#FF4B3E] transition-colors"
-                    >
-                      <option value="< $1,000 USD">&lt; $1,000 USD (Rp 15 Juta)</option>
-                      <option value="$1,000 - $3,000 USD">$1,000 - $3,000 USD</option>
-                      <option value="$3,000 - $7,000 USD">$3,000 - $7,000 USD</option>
-                      <option value="> $7,000 USD">&gt; $7,000 USD (Enterprise)</option>
-                    </select>
-                  </div>
+                <div>
+                  <label className="text-xs font-bold text-slate-700 dark:text-slate-300 block mb-1.5">
+                    Subjek
+                  </label>
+                  <input
+                    type="text"
+                    placeholder="cth. Diskusi proyek, kolaborasi, atau pertanyaan"
+                    value={formState.subject}
+                    onChange={(e) => setFormState({ ...formState, subject: e.target.value })}
+                    className="w-full text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-3.5 py-2.5 text-slate-900 dark:text-white focus:outline-hidden focus:border-[#FF4B3E] transition-colors"
+                  />
                 </div>
 
                 <div>

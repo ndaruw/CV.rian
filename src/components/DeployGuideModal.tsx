@@ -68,8 +68,6 @@ export const DeployGuideModal: React.FC<DeployGuideModalProps> = ({ isOpen, onCl
     <a href="#" class="brand">Riandaru<span>.</span></a>
     <nav>
       <a href="#about">Tentang</a>
-      <a href="#services">Layanan</a>
-      <a href="#portfolio">Portofolio</a>
       <a href="#contact">Kontak</a>
     </nav>
     <a href="#contact" class="btn-primary">Hire Me</a>
@@ -79,10 +77,10 @@ export const DeployGuideModal: React.FC<DeployGuideModalProps> = ({ isOpen, onCl
   <section class="hero">
     <div class="hero-content">
       <span class="kicker">GET EVERY SINGLE SOLUTIONS.</span>
-      <h1 class="headline">I'm Designer<br><span>Riandaru Jiwan Alwasis</span></h1>
+      <h1 class="headline">I'm Student<br><span>Riandaru Jiwan Alwasis</span></h1>
       <p class="bio">Mengembangkan solusi digital yang mengawinkan estetika minimalis, tipografi presisi, dan performa tinggi.</p>
       <div class="hero-actions">
-        <a href="#portfolio" class="btn-primary">Learn More</a>
+        <a href="#about" class="btn-primary">Learn More</a>
         <a href="#contact" class="btn-outline">Hire Me</a>
       </div>
     </div>
