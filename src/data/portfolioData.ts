@@ -13,7 +13,8 @@ export const PERSONAL_INFO = {
   location: 'Cilacap, Central Java',
   email: 'aiwasis557@gmail.com',
   github: 'https://github.com/ndaruw',
-  instagram: 'https://instagram.com',
+  instagram: 'https://www.instagram.com/rndruw?dmpr=MW43aHVlczE1eXlybQ==',
+  instagramHandle: '@rndruw',
   portfolioUrl: 'https://ndaruw.github.io/CV.rian/'
 };
 

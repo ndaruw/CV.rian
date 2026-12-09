@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Copy, Check, Send, MapPin, MessageSquare, ArrowUpRight } from 'lucide-react';
+import { Mail, Copy, Check, Send, MapPin, ArrowUpRight, Instagram, Github } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
 export const Contact: React.FC = () => {
@@ -101,30 +101,54 @@ export const Contact: React.FC = () => {
               </div>
             </div>
 
-            {/* Social channels */}
+            {/* Koneksi Lanjutan */}
             <div className="pt-2">
               <p className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider mb-3">
-                Koneksi Profesional
+                Koneksi Lanjutan
               </p>
-              <div className="flex flex-wrap gap-3">
-                <a
-                  href={PERSONAL_INFO.github}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-[#FF4B3E] dark:hover:text-[#FF4B3E] transition-colors"
-                >
-                  <span>GitHub</span>
-                  <ArrowUpRight size={13} />
-                </a>
-                <span className="text-slate-300 dark:text-slate-700">·</span>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <a
                   href={PERSONAL_INFO.instagram}
                   target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-[#FF4B3E] dark:hover:text-[#FF4B3E] transition-colors"
+                  rel="noopener noreferrer"
+                  className="p-3.5 rounded-xl bg-[#F8F9FA] dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 hover:border-[#FF4B3E] dark:hover:border-[#FF4B3E] flex items-center justify-between gap-3 group transition-colors"
                 >
-                  <span>Instagram</span>
-                  <ArrowUpRight size={13} />
+                  <div className="flex items-center gap-3 overflow-hidden">
+                    <div className="w-9 h-9 rounded-lg bg-[#FF4B3E]/10 flex items-center justify-center text-[#FF4B3E] shrink-0">
+                      <Instagram size={18} />
+                    </div>
+                    <div className="overflow-hidden">
+                      <p className="text-sm font-semibold text-slate-900 dark:text-white group-hover:text-[#FF4B3E] transition-colors truncate">
+                        Instagram
+                      </p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400 truncate">
+                        {PERSONAL_INFO.instagramHandle}
+                      </p>
+                    </div>
+                  </div>
+                  <ArrowUpRight size={16} className="text-slate-400 group-hover:text-[#FF4B3E] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0" />
+                </a>
+
+                <a
+                  href={PERSONAL_INFO.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-3.5 rounded-xl bg-[#F8F9FA] dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 hover:border-slate-400 dark:hover:border-slate-600 flex items-center justify-between gap-3 group transition-colors"
+                >
+                  <div className="flex items-center gap-3 overflow-hidden">
+                    <div className="w-9 h-9 rounded-lg bg-slate-200/70 dark:bg-slate-800 flex items-center justify-center text-slate-700 dark:text-slate-200 shrink-0">
+                      <Github size={18} />
+                    </div>
+                    <div className="overflow-hidden">
+                      <p className="text-sm font-semibold text-slate-900 dark:text-white truncate">
+                        GitHub
+                      </p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400 truncate">
+                        @ndaruw
+                      </p>
+                    </div>
+                  </div>
+                  <ArrowUpRight size={16} className="text-slate-400 group-hover:text-slate-900 dark:group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0" />
                 </a>
               </div>
             </div>

@@ -283,7 +283,7 @@ export async function generateCvPdf(): Promise<void> {
   doc.setTextColor(...NAVY);
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(9.5);
-  doc.textWithLink(PERSONAL_INFO.instagram.replace('https://', ''), colRightX, cursorY + 24.5, {
+  doc.textWithLink(`instagram.com/${PERSONAL_INFO.instagramHandle.replace('@', '')}`, colRightX, cursorY + 24.5, {
     url: PERSONAL_INFO.instagram
   });
 
